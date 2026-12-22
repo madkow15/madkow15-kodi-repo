@@ -14,7 +14,7 @@ Works with Kodi 21 (Omega) and Kodi 22.
 
 ### Already installed the skin from a zip?
 
-Do steps 1–3 only. From then on Kodi takes updates from this repository.
+Do all the steps anyway. In step 4 the button says **Update** or **Reinstall** instead of Install. Installing it through the repository is what tells Kodi where its updates come from. Your skin settings are kept.
 
 ## Updates
 
