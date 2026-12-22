@@ -1,0 +1,66 @@
+[B]1.4.0[/B]
+• TV show details screen now matches movies: Play next episode button, Up next row, Seasons row and cast
+• Top menu is now Movies, TV Shows, Search, Settings, Power (Director's Cuts and Collections tabs removed; the Director's cuts row stays on the home screen)
+• Fixed the "Nominated for 1 Academy Award" wording check
+
+[B]1.3.0[/B]
+• The Madkow15 look now covers all of Kodi: settings, add-ons, file manager, music, pictures, weather and every pop-up
+• Outfit font everywhere, dark teal colours, rounded panels, buttons, focus bars and on/off switches; Estuary's blue background and colour themes removed
+• Dialogs have a clean header with a close button instead of the Kodi logo; the login screen shows the Madkow15 name
+• New Episodes view: wide episode rows with thumbnail, runtime, air date, progress and plot under the show's backdrop and logo
+
+[B]1.2.0[/B]
+• New playback screen for movies and episodes: title or logo, cut badge, episode line, time played, time left and the time it ends ("Ends at 10:42 PM"), slim progress bar with chapter marks
+• Shown when paused, seeking, with the info button and with the on-screen controls; live TV, music and games keep the Estuary look
+
+[B]1.1.0[/B]
+• Score icons: Rotten Tomatoes tomato / splat / Certified Fresh, popcorn / spilled / Verified Hot, Metacritic logo and Must-See tag, IMDb and Letterboxd logos
+• Academy Awards: trophy and Oscar count in the score row, Won / Nominated badge on the details screen
+
+[B]1.0.0[/B]
+• First Madkow15 release (streaming-style home, details screen and poster wall, built on Estuary)
+
+[B]0.8.5[/B]
+• Updated language files from Transifex
+
+[B]0.8.3[/B]
+• Updated language files from Transifex
+
+[B]0.8.2[/B]
+• Updated language files from Transifex
+
+[B]0.8.1[/B]
+• Updated language files from Transifex
+
+[B]0.7.13[/B]
+• Updated language files from Transifex
+
+[B]0.7.12[/B]
+• Updated language files from Transifex
+
+[B]0.7.11[/B]
+• Updated language files from Transifex
+
+[B]0.7.10[/B]
+• Updated language files from Transifex
+
+[B]0.7.8[/B]
+• Updated language files from Transifex
+
+[B]0.7.7[/B]
+• Updated language files from Transifex
+
+[B]0.7.3[/B]
+• Updated language files from Transifex
+
+[B]0.7.1[/B]
+• Updated language files from Transifex
+
+[B]0.6.2[/B]
+• Updated language files from Transifex
+
+[B]0.6.1[/B]
+• Updated language files from Transifex
+
+﻿[B]0.0.1[/B]
+• Initial commit

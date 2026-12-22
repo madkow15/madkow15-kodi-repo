@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="skin.madkow15" version="1.4.0" name="Madkow15" provider-name="madkow15">
+	<requires>
+		<import addon="xbmc.gui" version="5.17.0"/>
+		<import addon="plugin.video.themoviedb.helper" version="5.0.0" optional="true"/>
+	</requires>
+	<extension point="xbmc.gui.skin" debugging="false">
+		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<platform>all</platform>
+		<summary lang="en_GB">A streaming-style skin for your own movie and TV library.</summary>
+		<description lang="en_GB">Madkow15 gives Kodi a streaming-app look: a big artwork hero for whatever is focused, rows for continue watching, new movies and episodes, and a row just for director's cuts and special editions. Each cut is its own movie with its own IMDb, Rotten Tomatoes, Metacritic and Letterboxd scores (via the TMDb Helper add-on). Built on Kodi's Estuary skin.</description>
+		<license>GPL-2.0-only (skin code, based on Estuary by phil65 and Team Kodi); CC BY-SA 4.0 (Estuary artwork); SIL OFL 1.1 (Outfit font)</license>
+		<source>https://github.com/madkow15/Madkow15-s-Kodi-Skin</source>
+		<assets>
+			<icon>resources/icon.png</icon>
+			<fanart>resources/fanart.jpg</fanart>
+		</assets>
+	</extension>
+</addon>
+<addon id="repository.madkow15" name="Madkow15 Repository" version="1.0.0" provider-name="madkow15">
+	<requires>
+		<import addon="xbmc.addon" version="12.0.0"/>
+	</requires>
+	<extension point="xbmc.addon.repository" name="Madkow15 Repository">
+		<dir>
+			<info compressed="false">https://raw.githubusercontent.com/madkow15/madkow15-kodi-repo/main/addons.xml</info>
+			<checksum>https://raw.githubusercontent.com/madkow15/madkow15-kodi-repo/main/addons.xml.md5</checksum>
+			<datadir zip="true">https://raw.githubusercontent.com/madkow15/madkow15-kodi-repo/main/zips/</datadir>
+			<hashes>sha256</hashes>
+		</dir>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary lang="en_GB">Updates for the Madkow15 skin</summary>
+		<description lang="en_GB">Install this once. Kodi then keeps the Madkow15 skin up to date by itself.</description>
+		<platform>all</platform>
+		<license>GPL-2.0-only</license>
+		<source>https://github.com/madkow15/madkow15-kodi-repo</source>
+		<assets>
+			<icon>icon.png</icon>
+		</assets>
+	</extension>
+</addon>
+</addons>
