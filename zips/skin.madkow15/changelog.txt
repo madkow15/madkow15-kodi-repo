@@ -1,3 +1,12 @@
+[B]2.0.0[/B]
+• New Spotlight look: the focused title's artwork fills the screen with a big title, details, scores and plot; a slim icon menu on the left opens with Left (Home, Movies, TV Shows, Search, Weather, Settings, Power)
+• Movies and TV Shows open in the new Spotlight view: a poster row with filter chips along the top (All, Unwatched, Director's cuts, Collections, Genres for movies; All, Unwatched, In progress, Genres for TV) plus Sort and More
+• Details screen: big title, "Ends at" time, studio logo (with the free Studio Icons add-on), and the page slides up when you scroll to the rows
+• TV details: season tabs with episode thumbnails, watched ticks and progress bars
+• Actor pages: the cast row is followed by "More with <actor>"; choose a film there to see all of that actor's films in your library
+• Weather: temperature and icon next to the clock, a weather card on the home screen, and a new weather page with the next hours and the week ahead
+• Skin settings → Home screen: turn each home row and both weather panels on or off
+
 [B]1.4.0[/B]
 • TV show details screen now matches movies: Play next episode button, Up next row, Seasons row and cast
 • Top menu is now Movies, TV Shows, Search, Settings, Power (Director's Cuts and Collections tabs removed; the Director's cuts row stays on the home screen)
