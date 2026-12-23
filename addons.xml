@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="skin.madkow15" version="2.0.0" name="Madkow15" provider-name="madkow15">
+<addon id="skin.madkow15" version="3.0.0" name="Madkow15" provider-name="madkow15">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 		<import addon="plugin.video.themoviedb.helper" version="5.0.0" optional="true"/>
@@ -12,8 +12,8 @@
 	<extension point="xbmc.addon.metadata">
 		<platform>all</platform>
 		<summary lang="en_GB">A streaming-style skin for your own movie and TV library.</summary>
-		<description lang="en_GB">Madkow15 gives Kodi a streaming-app look: a big artwork hero for whatever is focused, rows for continue watching, new movies and episodes, and a row just for director's cuts and special editions. Each cut is its own movie with its own IMDb, Rotten Tomatoes, Metacritic and Letterboxd scores (via the TMDb Helper add-on). Built on Kodi's Estuary skin.</description>
-		<license>GPL-2.0-only (skin code, based on Estuary by phil65 and Team Kodi); CC BY-SA 4.0 (Estuary artwork); SIL OFL 1.1 (Outfit font)</license>
+		<description lang="en_GB">Madkow15 gives Kodi a streaming-app look: a big artwork hero for whatever is focused, rows for continue watching, new movies and episodes, and a row just for director's cuts and special editions. Each cut is its own movie with its own IMDb, Rotten Tomatoes, Metacritic and Letterboxd scores (via the TMDb Helper add-on). Every screen is designed for Madkow15: home, library, details, settings, add-ons, live TV, playback and pop-ups.</description>
+		<license>GPL-2.0-or-later (skin code and artwork); SIL OFL 1.1 (Outfit and Noto fonts)</license>
 		<source>https://github.com/madkow15/Madkow15-s-Kodi-Skin</source>
 		<assets>
 			<icon>resources/icon.png</icon>

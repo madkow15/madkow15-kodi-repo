@@ -1,3 +1,13 @@
+[B]3.0.0[/B]
+• Madkow15 is now its own skin: Estuary is gone and every screen is designed from scratch, so no Kodi default screens are left
+• Settings: a tile hub, new settings pages, skin settings, system info, profiles and screen calibration
+• Add-ons: a poster wall for TMDb Helper, YouTube and other add-ons, and a full-screen add-on details page
+• Live TV: channels, a new TV guide, recordings, timers and search, plus the channel and group managers and guide pop-ups
+• Playback: new round on-screen controls for video and music, bookmarks, playback details and a mini player
+• Every pop-up redrawn: keyboard, number pad, menus, lists, yes/no, file browser, sources, subtitles, versions and extras (director's cuts), music and picture info, smart playlists, game controllers
+• New Search window: your library, TMDb Helper movies, shows and people, YouTube, TV guide, music and add-ons
+• New icon set and a lighter download (about half the size)
+
 [B]2.0.0[/B]
 • New Spotlight look: the focused title's artwork fills the screen with a big title, details, scores and plot; a slim icon menu on the left opens with Left (Home, Movies, TV Shows, Search, Weather, Settings, Power)
 • Movies and TV Shows open in the new Spotlight view: a poster row with filter chips along the top (All, Unwatched, Director's cuts, Collections, Genres for movies; All, Unwatched, In progress, Genres for TV) plus Sort and More
